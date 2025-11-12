@@ -1,0 +1,5 @@
+[
+  { "id": 1, "name": "Alice", "age": 30, "email": "alice@example.com", "joined": "2021-05-12" },
+  { "id": 2, "name": "Bob", "age": 22, "email": "bob@example.com", "joined": "2022-03-08" },
+  { "id": 3, "name": "Charlie", "age": 28, "email": "charlie@example.com", "joined": "2020-11-20" }
+]

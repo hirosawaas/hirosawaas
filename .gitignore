@@ -1,0 +1,117 @@
+# Node modules
+node_modules/
+
+# Build outputs
+dist/
+build/
+
+# Vite cache
+.vite/
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Dependency directories
+/.pnp
+.pnp.js
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# TypeScript build output
+*.tsbuildinfo
+
+# Editor directories and files
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Mac folder attributes
+.AppleDB
+.AppleDesktop
+.LSOverride
+
+# Temporary files
+*.tmp
+*.temp
+
+# Lock files (optionally track one of them; commonly you keep package-lock.json or yarn.lock)
+# If you want to keep package-lock.json in git, remove the following line
+# package-lock.json
+
+# Logs created by test runners
+coverage/
+.nyc_output/
+
+# JetBrains IDE
+/.idea/
+/*.iml
+
+# Storybook
+.out/
+.storybook/build
+
+# Generated files
+dist-ssr/
+
+# Local server files
+*.local
+
+# ESLint cache
+.eslintcache
+
+# Parcel cache
+.cache/
+
+# MacOS Finder files
+.DS_Store
+
+# SASS cache
+.sass-cache/
+
+# Optional: VS Code settings folder for workspace
+.vscode/
+
+# Optional: System swap files
+*.swp
+
+# Optional: Certificate files
+*.crt
+*.key
+
+# Optional: Secrets for development
+secrets.json
+
+# Optional: firebase
+.firebase/
+
+# If you use Yarn 2 (berry) - ignore cache and .yarn/*
+.yarn/*
+!.yarn/releases
+!.yarn/plugins
+!.yarnrc.yml
+
+# pnpm store
+.pnpm-store/
+
+# Docker
+docker-compose.override.yml
+.docker/
+
+# MacOS extended attributes
+*.DS_Store
+
+# Lockfile for pnpm - track if desired
+# pnpm-lock.yaml
+
+# If using React Native or Expo, add their ignores too (not included here)
